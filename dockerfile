@@ -1,7 +1,7 @@
-FROM PHP:8.6.1-cli 
+FROM php:8.6.1-cli 
 
 # Set Working Directory 
-WORDIR /app
+WORKDIR /app
 
 #Copy Your Project files into the conatiner 
 COPY . /app 
